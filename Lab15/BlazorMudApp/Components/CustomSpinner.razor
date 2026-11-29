@@ -1,0 +1,12 @@
+<div class="spinner-holder">
+    <div class="spinner-border text-@Color"
+         style="width: @(Size * 10)px; height: @(Size * 10)px;"
+         role="status" aria-label="Завантаження">
+        <span class="visually-hidden">Loading...</span>
+    </div>
+</div>
+
+@code {
+    [Parameter] public string Color { get; set; } = "primary";
+    [Parameter] public int Size { get; set; } = 5;
+}
